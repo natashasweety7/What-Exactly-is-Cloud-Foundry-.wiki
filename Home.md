@@ -1,3 +1,5 @@
+# What Exactly is Cloud Foundry?
+
 The PaaS on PaaS marketure has me confused.  The ecosystem surrounding Cloud Foundry demonstrates how PaaS, the middle level between SaaS and IaaS is actually a multi-layered market space.  A way to unwind the recursive relationship between Cloud Foundry and ecosystem partners is to first start calling the technology a ‘cloud-enabled platform’, and limit PaaS as an instantiation of the cloud-enabled platform delivered as a service.   The CloudFoundry ecosystem partners (e.g. AppFog, Stackato, Uhuru, Tier3) seem to be competing on ease of use enhancements, bundled technology (e.g. language support, cache support, database support), or managed hosting.
 
 
@@ -11,4 +13,5 @@ WSO2 Carbon / Stratos Application Platform
 WSO2 Carbon / Stratos Application Platform
 
 My passion is to help teams architect and rapidly build solutions by using highly capable application platform services, delivered at the right level of abstraction.   I have a few blog post describing how to understand Cloud dimensions, simplify Platform as a Service complexity, review Platform as a Service reference architecture, and select a Platform as a Service offering.
+
 Author: [Chris Haddad  ](https://dzone.com/articles/what-exactly-cloud-foundry)  
